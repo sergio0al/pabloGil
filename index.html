@@ -31,10 +31,19 @@ Pablo no tiene todavía un título que enseñar, pero tiene algo que muchos de l
             </div>
         <img src="images/porro.png" alt="" id="porro">
         </div>
-        <div>
+        <section id="comentarios">
             <h2>COMENTARIOS</h2>
-            
-        </div>
+            <form id="form-comentario">
+                <p class="aviso">Comentas como <strong id="mi-id">anónimo</strong>. Los comentarios no se pueden editar ni eliminar.</p>
+                <textarea id="texto-comentario" maxlength="500" rows="3" placeholder="Escribe un comentario..." required></textarea>
+                <div class="pie-form">
+                    <span id="estado-comentario"></span>
+                    <button type="submit">Comentar</button>
+                </div>
+            </form>
+            <ul id="lista-comentarios"></ul>
+        </section>
     </main>
+    <script src="comentarios.js"></script>
 </body>
 </html>
